@@ -10,6 +10,7 @@ services:
       CLICKHOUSE_DEFAULT_ACCESS_MANAGEMENT: "1"
     volumes:
       - clickhouse_data:/var/lib/clickhouse
+      - ./db/init:/docker-entrypoint-initdb.d:ro
 
 volumes:
   clickhouse_data:
